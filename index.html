@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Wellness | Best Physiotherapy Clinic in [City]</title>
+    <meta name="description" content="Professional physiotherapy and wellness services at Aura Wellness. Specialized in sports injury and posture correction. Book your appointment today.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-content">
+            <div class="logo">AURA</div>
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact" class="btn-cta">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <h1>Move better, <br><span class="text-accent">live pain-free.</span></h1>
+            <p>Expert physiotherapy tailored to your lifestyle. We help you recover faster and stay stronger.</p>
+            <div class="hero-btns">
+                <a href="#contact" class="btn-primary">Start Recovery</a>
+                <a href="https://wa.me/123456789" class="btn-secondary">WhatsApp Us</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Our Specializations</h2>
+            <div class="service-grid">
+                <div class="card">
+                    <span class="icon">🧘</span>
+                    <h3>Manual Therapy</h3>
+                    <p>Hands-on techniques to mobilize joints and soft tissues for immediate relief.</p>
+                </div>
+                <div class="card">
+                    <span class="icon">🏃</span>
+                    <h3>Sports Recovery</h3>
+                    <p>Targeted treatments for athletes to get back into the game safely.</p>
+                </div>
+                <div class="card">
+                    <span class="icon">🧍</span>
+                    <h3>Posture Care</h3>
+                    <p>Correction programs designed for office professionals and chronic back pain.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-box">
+                <h2>Request a Callback</h2>
+                <form id="bookingForm">
+                    <div class="input-group">
+                        <input type="text" id="name" placeholder="Full Name" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" id="email" placeholder="Email Address" required>
+                    </div>
+                    <div class="input-group">
+                        <select id="service-select">
+                            <option value="">Select Service</option>
+                            <option value="physio">Physiotherapy</option>
+                            <option value="massage">Sports Massage</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Request</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
